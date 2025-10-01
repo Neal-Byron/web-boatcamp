@@ -1,0 +1,24 @@
+// Select the table element
+const table = document.getElementById("myTable");
+
+
+const testElements = [
+  "First Name", "Last Name", "Points",
+  "Jill", "Smith", "50",
+  "Eve", "Jackson", "94"
+  "Adam", "Johnson", "67"
+];
+
+
+let elementIndex = 0; // Index to track each test element
+for (let i = 0; i < 4; i++) {
+  const row = table.insertRow(); 
+
+  for (let j = 0; j < 3; j++) {
+    const cell = row.insertCell(); 
+
+    cell.textContent = testElements[elementIndex];
+    elementIndex++;
+  }
+}
+
